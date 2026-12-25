@@ -33,8 +33,8 @@ struct node {
    int value;                  // 4 bytes
    // 4 bytes padding         // aligment for 8 byte pointer 
    struct node *next;      // 8 bytes
-};````
-
+};
+```
 
 malloc allocates these in 32-byte chunks (16-byte glibc chunk header + alignment), and ASLR randomizes the heap base on each run while keeping relative offsets consistent.
 
