@@ -35,6 +35,7 @@ struct node {
    struct node *next;      // 8 bytes
 };````
 
+
 malloc allocates these in 32-byte chunks (16-byte glibc chunk header + alignment), and ASLR randomizes the heap base on each run while keeping relative offsets consistent.
 
 **To compile the program, bash:**
@@ -45,6 +46,4 @@ make
 **To clean up the object files, bash:**
 ```bash 
 make clean 
-```
-```
 ```
