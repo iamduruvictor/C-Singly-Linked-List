@@ -30,29 +30,21 @@ On 64 bit Linux, each node is **16 bytes**:
 ```text 
 ```text 
 struct node {
-   int data;                  // 4 bytes
+   int value;                  // 4 bytes
    // 4 bytes padding         // aligment for 8 byte pointer 
-   struct node *address;      // 8 bytes
-};
-```
-``` 
-``` 
-```
-``` 
-``
+   struct node *next;      // 8 bytes
+};````
+
 malloc allocates these in 32-byte chunks (16-byte glibc chunk header + alignment), and ASLR randomizes the heap base on each run while keeping relative offsets consistent.
 
 **To compile the program, bash:**
-``` bash
-make 
-``
-
-```
-**To clear the object files, bash:**
 ```bash
+make 
+``` 
+
+**To clean up the object files, bash:**
+```bash 
 make clean 
 ```
 ```
-
-
 ```
