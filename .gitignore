@@ -1,0 +1,9 @@
+*.o 
+
+linked_list
+main
+
+.gdb_history
+**/.gdb_history
+
+*.swp
